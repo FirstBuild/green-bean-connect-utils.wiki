@@ -3,3 +3,5 @@
 [[Machines]]  
 [[Tools]]  
 [[Supplies]]  
+[[Sponsors]]  
+[[Prizes]]  
