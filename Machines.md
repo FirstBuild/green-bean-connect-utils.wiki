@@ -1,3 +1,6 @@
 [[WaterJet]]  
 [[Shopbot]]  
 [[CNC Press Brake]]  
+[[Laser]]  
+[[Makerbot]]  
+[[Fortus]]  
