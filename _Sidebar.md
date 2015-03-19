@@ -1,1 +1,4 @@
-Sidebar
+[[Getting Started]]
+[[Machines]]
+[[Tools]]
+[[Supplies]]
