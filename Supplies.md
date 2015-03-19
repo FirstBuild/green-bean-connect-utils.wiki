@@ -1,3 +1,3 @@
-[[Electrical Tape]]
-[[3M 367 adhesive]]
-[[Heatshrink]]
+[[Electrical Tape]]  
+[[3M 367 adhesive]]  
+[[Heatshrink]]  
