@@ -1,7 +1,7 @@
-GreenBean Connect
-GreenBean
-Bluetooth USB dongle
-FTDI Breakout
+GreenBean Connect  
+GreenBean  
+Bluetooth USB dongle  
+FTDI Breakout  
 LiPo Charger
 16x2 LCD Pi Plate
 NeoPixel 8x8
